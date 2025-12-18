@@ -1,0 +1,10 @@
+{
+  "name": "Rock Paper Scissors",
+  "version": "1.0.1",
+  "max_players": 2,
+  "type": "cli",
+  "entry": {
+    "server": "server.py",
+    "client": "client.py"
+  }
+}
